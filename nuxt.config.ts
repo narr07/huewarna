@@ -5,6 +5,13 @@ export default defineNuxtConfig({
 		compatibilityVersion: 4,
 	},
 	devtools: { enabled: true },
+	nitro: {
+		preset: 'cloudflare-pages',
+		prerender: {
+			crawlLinks: true,
+			routes: ['/'],
+		},
+	},
 	modules: [
 		'@nuxt/ui',
 		'@pinia/nuxt',
