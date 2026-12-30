@@ -85,7 +85,7 @@
 						class="text-[11px] mt-0.5"
 						:style="{ color: c.textMuted }"
 					>
-						© {{ new Date().getFullYear() }} HueWarna (huewarna.permadi.dev). All rights reserved.
+						© {{ new Date().getFullYear() }} HueWarna by <a href="https://permadi.dev" target="_blank" rel="noopener" class="underline">Dinar Permadi</a>. All rights reserved.
 					</p>
 				</div>
 			</div>
